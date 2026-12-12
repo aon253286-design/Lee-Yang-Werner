@@ -1,0 +1,5 @@
+s [1.  0.8 0.6] min -0.0 identity error 2.22e-16 PSD certificate True
+s [1.  0.7 0.6] min 0.075 identity error 3.33e-16 PSD certificate True
+s [1. 1. 1.] min -0.5 identity error 0.00e+00 PSD certificate False
+t 0.6 100 samples min 0.493129442 max discrepancy 7.77e-16
+t 0.65 100 samples min 0.484964414 max discrepancy 7.77e-16
